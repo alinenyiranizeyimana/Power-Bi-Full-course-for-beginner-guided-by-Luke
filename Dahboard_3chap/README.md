@@ -2,6 +2,7 @@
 
 ![Job Title Drill Through dashboard](images/dashboard.png)
 
+![Job Title Drill Through dashboard](images/drill.png)
 ## Introduction
 
 I built this dashboard in Power BI while following a beginner Power BI course guided by Luke. It helps job seekers explore the job market for a selected job title, such as Senior Data Scientist.
